@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "593df8fe89fd83ee",
+        "id": "0fbeabc6efa02537",
         "type": "tabs",
         "children": [
           {
-            "id": "1988cf5f4445c246",
+            "id": "cde9d56037fc8dfd",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "graph",
               "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -182,42 +182,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "1988cf5f4445c246",
+  "active": "cde9d56037fc8dfd",
   "lastOpenFiles": [
-    "知識庫/概念/Code Splitting.md",
-    "知識庫/Nuxt 4 簡介與核心特色.md",
-    "知識庫/概念/HMR.md",
-    "知識庫/概念/Tree-shaking.md",
-    "知識庫/Nuxt 檔案架構.md",
-    "知識庫/資料庫/Neon.md",
-    "AGENTS.md",
-    "Auto-imports.md",
-    "已整理目錄.md",
-    "Clippings/Get Started with Nuxt v4.md",
-    "Untitled.md",
+    "原始資料/PKCE（Proof Key for Code Exchange).md",
+    "原始資料/OpenID Connect（OIDC）.md",
+    "原始資料/BFF（Backend for Frontend）.md",
+    "原始資料/JWKS（JSON Web Key Set）.md",
+    "知識庫/後端/BFF（Backend for Frontend）.md",
+    "知識庫/後端/Refresh Token.md",
+    "知識庫/後端/JWKS.md",
+    "知識庫/後端/PKCE.md",
+    "知識庫/後端/OpenID Connect（OIDC）.md",
+    "知識庫/後端/OAuth.md",
+    "知識庫/概念/Token Introspection 與 Revocation.md",
+    "知識庫/概念/XSS 與 CSRF.md",
+    "知識庫/概念/Session 與 Cookie.md",
+    "知識庫/概念/DPoP.md",
+    "知識庫/概念/SSO.md",
+    "知識庫/概念/ID Token.md",
+    "知識庫/概念/Access Token.md",
+    "知識庫/概念/JWT.md",
+    "原始資料/Refresh Token（更新權杖）.md",
+    "原始資料/OAuth.md",
+    "知識庫/概念/Policy as Code.md",
+    "知識庫/概念/Configuration Drift.md",
+    "知識庫/概念/Terraform State.md",
+    "知識庫/概念/Infrastructure as Code.md",
+    "知識庫/概念/NAT.md",
+    "知識庫/概念/Load Balancer.md",
+    "知識庫/DevOps",
+    "知識庫/AI",
     "知識庫/其他",
-    "範本/來源摘錄範本.md",
-    "Clippings/Build Full-Stack Servers.md",
     "Clippings",
-    "知識庫/概念/Copy-on-Write.md",
-    "原始資料/Neon.md",
-    "原始資料/Nuxt 檔案架構.md",
-    "知識庫/概念/Point-in-Time Recovery.md",
-    "知識庫/概念/Scale to Zero.md",
-    "知識庫/概念/Vite.md",
-    "知識庫/概念/Nitro.md",
-    "範本/知識筆記範本.md",
-    "範本/概念筆記範本.md",
-    "知識庫/概念/CSR.md",
-    "知識庫/概念/SSR.md",
     "知識庫/概念",
-    "知識庫/Nuxt.md",
     "知識庫/前端",
     "知識庫/後端",
     "知識庫/資料庫",
     "知識庫/Nuxt",
-    "範本",
-    "原始資料",
-    "知識庫"
+    "範本"
   ]
 }

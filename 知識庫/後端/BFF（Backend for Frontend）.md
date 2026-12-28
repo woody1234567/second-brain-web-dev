@@ -60,12 +60,12 @@ flowchart TD
 
 ### 2. BFF vs. API Gateway
 
-| 比較項目 | BFF | API Gateway |
-| --- | --- | --- |
-| 服務對象 | 特定前端應用（如 Web BFF、Mobile BFF） | 多個應用及跨服務流量 |
-| API Aggregation | 核心職責之一 | 視需求而定 |
+| 比較項目               | BFF                                | API Gateway            |
+| ------------------ | ---------------------------------- | ---------------------- |
+| 服務對象               | 特定前端應用（如 Web BFF、Mobile BFF）       | 多個應用及跨服務流量             |
+| API Aggregation    | 核心職責之一                             | 視需求而定                  |
 | Session 與 Token 管理 | 經常負責（作為 OAuth Confidential Client） | 通常不負責 Session，多負責驗證或轉送 |
-| 部署特性 | 與特定前端應用緊密耦合 | 集中式基礎設施 |
+| 部署特性               | 與特定前端應用緊密耦合                        | 集中式基礎設施                |
 
 ### 3. 企業多應用 + 中央 Auth Server + SSO
 
